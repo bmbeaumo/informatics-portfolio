@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brendan Beaumont | Informatics Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <span class="site-title">Brendan Beaumont | Informatics Portfolio</span>
+      <nav>
+        <a href="index.html">About Me</a>
+        <a href="mywork.html" class="current">My Work</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>My Work</h1>
+    <p class="intro">
+      Projects I made this semester in INFO-I101: a generative art piece, a song made with code, and three data visualizations in R.
+    </p>
+
+    <!-- ================= 1. GENERATIVE ART ================= -->
+    <h2>Generative Art</h2>
+    <section class="project">
+      <h3>Random Circles</h3>
+
+      <iframe class="embed art"
+              src="https://editor.p5js.org/bmbeaumo/full/0NxxaRhQc"
+              title="Generative art piece: Random Circles"
+              loading="lazy"></iframe>
+
+      <p class="caption">
+        This p5.js sketch draws a row of 10 evenly spaced circles, and each circle gets a random size and color.
+        Click the sketch to generate a brand-new version, so no two clicks look the same.
+        I used a for loop to draw every circle, and I tried out noLoop() and redraw() so the art only changes when you click.
+      </p>
+
+      <a class="open-link" href="https://editor.p5js.org/bmbeaumo/sketches/0NxxaRhQc" target="_blank" rel="noopener">
+        Open the sketch and code in the p5.js editor
+      </a>
+    </section>
+
+    <!-- ================= 2. STRUDEL SONG ================= -->
+    <h2>Strudel Song</h2>
+    <section class="project">
+      <h3>C Minor Groove</h3>
+
+      <iframe class="embed music"
+              src="https://strudel.cc/#Ly8gUHJlYmFrZSBzY3JpcHQKLy8KLy8gVGhpcyBpcyBjb2RlIHRoYXQgaXMgbG9hZGVkIGJlZm9yZSB5b3VyIHBhdHRlcm4gaXMgcnVuLgovLyBZb3UgY2FuIHVzZSBpdCB0byBkZWZpbmUgY3VzdG9tIGZ1bmN0aW9ucyB0byB1c2UgaW4gYW55IHBhdHRlcm4uCi8vIAovLyBUaGlzIGlzIGFuIGluaXRpYWwgZXhhbXBsZSBzY3JpcHQuIFlvdSBjYW4gZWRpdCBpdCB0byBhZGQgCi8vIHlvdXIgb3duIGZ1bnRpb25zLgovLwovLyBUbyB1c2UgYSBzY3JpcHQgc2hhcmVkIGJ5IHNvbWUgb3RoZXIgdXNlciB5b3UgY2FuIHVzZQovLyB0aGUgaW1wb3J0LWJ1dHRvbiBvciBwYXN0ZSB0aGUgc2NyaXB0IGluIHRoaXMgZWRpdG9yLgoKY29uc3QgcmF0Y2hldCA9IHJlZ2lzdGVyKCdyYXRjaGV0JywgKHBhdCkgPT4gcGF0LnNvbWV0aW1lcyhwbHkoMikpKQoKLy8gPT09IERSVU1TID09PQokOiBzKCJiZCoyIH4gc2QgfiIpLmJhbmsoIlJvbGFuZFRSOTA5IikuZ2FpbigxLjEpCiQ6IHMoIjxoaCo4IGhoKjQgW2hoIGhoXSBoaCo4PiIpLmdhaW4oMC41KQoKLy8gPT09IEJBU1MgPT09CiQ6IG5vdGUoIjxjMiBlYjIgZzIgYmIxPiIpLnNvdW5kKCJzYXd0b290aCIpLmxwZig0MDApLmdhaW4oMC45KQoKLy8gPT09IE1FTE9EWSA9PT0KJDogbigiMCAyIDQgPDcgNT4iKS5zY2FsZSgiQzptaW5vciIpLnNvdW5kKCJnbV9lcGlhbm8xIikucm9vbSgwLjMpLnNsb3coMikuZ2FpbigxLjIp"
+              title="Strudel song: C Minor Groove"
+              allow="autoplay"
+              loading="lazy"></iframe>
+
+      <p class="caption">
+        This song is built from three labeled tracks of code: Roland TR-909 drums, a low sawtooth bass line,
+        and an electric piano melody in the C minor scale. Press play in the window above to listen.
+        After my roommate said the beat felt repetitive and the melody was hard to hear, I made the hi-hats switch
+        between four different patterns and turned the melody up, which taught me how small changes in code can make a song feel more alive.
+      </p>
+
+      <a class="open-link" href="https://strudel.cc/#Ly8gUHJlYmFrZSBzY3JpcHQKLy8KLy8gVGhpcyBpcyBjb2RlIHRoYXQgaXMgbG9hZGVkIGJlZm9yZSB5b3VyIHBhdHRlcm4gaXMgcnVuLgovLyBZb3UgY2FuIHVzZSBpdCB0byBkZWZpbmUgY3VzdG9tIGZ1bmN0aW9ucyB0byB1c2UgaW4gYW55IHBhdHRlcm4uCi8vIAovLyBUaGlzIGlzIGFuIGluaXRpYWwgZXhhbXBsZSBzY3JpcHQuIFlvdSBjYW4gZWRpdCBpdCB0byBhZGQgCi8vIHlvdXIgb3duIGZ1bnRpb25zLgovLwovLyBUbyB1c2UgYSBzY3JpcHQgc2hhcmVkIGJ5IHNvbWUgb3RoZXIgdXNlciB5b3UgY2FuIHVzZQovLyB0aGUgaW1wb3J0LWJ1dHRvbiBvciBwYXN0ZSB0aGUgc2NyaXB0IGluIHRoaXMgZWRpdG9yLgoKY29uc3QgcmF0Y2hldCA9IHJlZ2lzdGVyKCdyYXRjaGV0JywgKHBhdCkgPT4gcGF0LnNvbWV0aW1lcyhwbHkoMikpKQoKLy8gPT09IERSVU1TID09PQokOiBzKCJiZCoyIH4gc2QgfiIpLmJhbmsoIlJvbGFuZFRSOTA5IikuZ2FpbigxLjEpCiQ6IHMoIjxoaCo4IGhoKjQgW2hoIGhoXSBoaCo4PiIpLmdhaW4oMC41KQoKLy8gPT09IEJBU1MgPT09CiQ6IG5vdGUoIjxjMiBlYjIgZzIgYmIxPiIpLnNvdW5kKCJzYXd0b290aCIpLmxwZig0MDApLmdhaW4oMC45KQoKLy8gPT09IE1FTE9EWSA9PT0KJDogbigiMCAyIDQgPDcgNT4iKS5zY2FsZSgiQzptaW5vciIpLnNvdW5kKCJnbV9lcGlhbm8xIikucm9vbSgwLjMpLnNsb3coMikuZ2FpbigxLjIp" target="_blank" rel="noopener">
+        Open the song in Strudel
+      </a>
+    </section>
+
+    <!-- ================= 3. R DATA VISUALIZATIONS ================= -->
+    <h2>R Data Visualizations: <em>R You Watching?</em> Dexter</h2>
+    <section class="project">
+      <p class="caption" style="margin-top:0">
+        For this project I used R to investigate the ratings and plot summaries of all 96 episodes of the TV show <em>Dexter</em>, using episode data from TVmaze.
+        I made three graphs: a histogram of ratings, a line graph of ratings over time, and a bar graph of words in the episode descriptions.
+        The most interesting thing I found was that the series finale was rated lower than every other episode, even though I enjoyed it.
+      </p>
+
+      <!-- Put your three PNGs from the homework ZIP in an "images" folder and rename them
+           ratings.png, trends.png and storylines.png (or change the src names below to match). -->
+      <div class="viz-grid">
+
+        <figure>
+          <img src="ratings.png"
+               alt="Blue histogram titled Most Episodes Rated Around 8, showing how many Dexter episodes received each rating. The tallest bars are between 7.5 and 8.5, with about 37 episodes rated 8 to 8.5. A few episodes are rated above 9, and a single episode sits alone between 5.5 and 6 on the far left, giving the graph a long tail toward low ratings.">
+          <figcaption>
+            <strong>Graph 1: Most Episodes Rated Around 8 (histogram).</strong>
+            This histogram shows how many episodes received each rating. Most episodes are rated between 7.5 and 8.5,
+            and the graph is left-skewed because a few low-rated episodes pull the mean below the median.
+          </figcaption>
+        </figure>
+
+        <figure>
+          <img src="trends.png"
+               alt="Orange line graph with dots titled Steady Ratings Until the Finale, showing the rating of each Dexter episode in order from 1 to 96. Ratings bounce between about 7.5 and 9 for most of the series and peak at about 9.3 near episode 48. They slowly slip to around 7.2 in the last season, then drop sharply to 5.6 at the final episode.">
+          <figcaption>
+            <strong>Graph 2: Steady Ratings Until the Finale (line graph).</strong>
+            This line graph follows the ratings from the first episode to the last. They stay steady around 8 for most of the show,
+            peak at about 9.3 near episode 48, and then fall to 5.6 for the finale, the lowest point in the whole series.
+          </figcaption>
+        </figure>
+
+        <figure>
+          <img src="storylines.png"
+               alt="Bar graph titled Dexter Dominates the Descriptions, counting how many episode summaries contain each of four words. The dark red bar for dexter is by far the tallest at 92. Murder has 12, blood has 10, and mystery has 0, so it has no bar.">
+          <figcaption>
+            <strong>Graph 3: Dexter Dominates the Descriptions (bar graph).</strong>
+            This bar graph counts how often four words show up in the episode summaries. "Dexter" appears 92 times,
+            far more than "murder" (12) or "blood" (10), while "mystery" never appears, which shows the descriptions focus on the main character.
+          </figcaption>
+        </figure>
+
+      </div>
+    </section>
+
+    <!-- ================= REFLECTION ================= -->
+    <h2>Reflection</h2>
+    <div class="reflection">
+      <p>
+        The biggest connection I see between my projects is that they all use code to find and create patterns.
+        In p5.js a for loop repeated the same circle rule ten times, in Strudel I wrote patterns like &lt;hh*8 hh*4 [hh hh] hh*8&gt; to make the hi-hats change from one cycle to the next,
+        and in R I used code to find the patterns hidden in 96 episodes of <em>Dexter</em>, like how steady the ratings stayed until the finale.
+        Both projects also taught me that the first version is rarely the final one. My song got better after my roommate's feedback,
+        and my graphs became much clearer once I added colors, labels, and titles that explained what they showed.
+        Next, I would like to use what I learned in R to explore data connected to financial planning and insurance, the field I hope to work in, like how savings grow or how insurance costs change over time.
+      </p>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 Brendan Beaumont &middot; Informatics Portfolio
+  </footer>
+
+</body>
+</html>
